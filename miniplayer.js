@@ -15,6 +15,7 @@
 //     capa fica 6 s à mostra depois do toque; apertar e segurar numa capa abre um menu grande.
 //   - versão 1.8.1: a bolinha de carregando aparece no soltar do dedo; o voltar rola na hora.
 //   - o vídeo fica por cima do cabeçalho e do menu lateral do YouTube Music (versão 1.3).
+//   - versão 1.9.2: na busca, o ☰ e o logo ficam à vista (o logo leva ao Início).
 // Lugar, tamanho e "escondido" ficam guardados no localStorage da página.
 // A miniatura é o próprio ytmusic-player#player com player-ui-state="MINIPLAYER" (position: fixed,
 // 320x180 em px da página). O tamanho muda por transform: scale, sem mexer no player do YouTube.
@@ -50,6 +51,13 @@
     html.pk-mini ytmusic-player-page#player-page { z-index: 2147482000 !important; }
     html.pk-oculto ytmusic-player#player[player-ui-state="MINIPLAYER"] {
       visibility: hidden !important; pointer-events: none !important;
+    }
+    /* Em tela estreita o YouTube Music põe a caixa de busca com position: absolute a partir da
+       esquerda do cabeçalho, por cima do ☰ e do logo. Sem eles não há como voltar ao Início.
+       A caixa volta para o fluxo do meio do cabeçalho, ao lado do logo. */
+    ytmusic-search-box[is-mobile-view] {
+      position: relative !important; left: 0 !important; top: 0 !important;
+      width: 100% !important; margin: 0 8px !important;
     }
     #pk-ctl, #pk-voltar { position: fixed; z-index: 2147483000; }
     html:not(.pk-mini) #pk-ctl, html.pk-oculto #pk-ctl { display: none !important; }

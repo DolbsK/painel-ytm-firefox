@@ -9,6 +9,7 @@ Extensão do Firefox para usar o YouTube Music numa tela touch pequena (feita pa
 - **Carregando:** uma bolinha gira enquanto a página trava depois de um toque (o YouTube Music para de 3 a 4 s num Raspberry Pi).
 - **Apertar e segurar** numa capa ou numa música abre um menu grande com Tocar, Aleatório, fila, biblioteca e playlist.
 - **Voltar** devolve a página na mesma rolagem.
+- **Busca sem perder o Início:** em tela estreita o YouTube Music põe a caixa de busca por cima do ☰ e do logo. A extensão põe a caixa ao lado deles. Tocar no logo volta ao Início.
 - **Sem o aviso "Vídeo pausado. Quer continuar assistindo?":** a cada minuto a extensão renova o `window._lact` (hora do último toque que o YouTube Music usa). Se o aviso aparecer mesmo assim, ela toca no "Sim".
 
 O YouTube Music cancela cliques depois de um toque de dedo, como proteção contra clique fantasma. Os botões da extensão contornam isso. Os comentários do `miniplayer.js` explicam como.

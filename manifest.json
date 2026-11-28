@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Painel touch: YouTube Music",
-  "version": "1.9.1",
+  "version": "1.9.2",
   "description": "YouTube Music numa tela touch pequena: miniatura arrastável, barra de baixo para o dedo, menu de apertar e segurar e sem o aviso de presença.",
   "browser_specific_settings": {
     "gecko": {
